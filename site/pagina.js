@@ -3,7 +3,7 @@
 (function () {
   "use strict";
 
-  var REPO = "rodneyrinaldi/stj-agent-mcp-install";
+  var REPO = "rodneyrinaldi/stj-mcp-install";
   var ARQUIVO = /^stj-mcp-setup-(\d+\.\d+\.\d+)\.exe$/;
   var PREFIXO = "https://github.com/" + REPO + "/releases/download/";
 

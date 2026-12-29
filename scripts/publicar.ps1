@@ -24,7 +24,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $Origem = (Resolve-Path $Origem).Path
 Set-Location (Split-Path $PSScriptRoot -Parent)
-$repo = 'rodneyrinaldi/stj-agent-mcp-install'
+$repo = 'rodneyrinaldi/stj-mcp-install'
 $tag = "v$Versao"
 $nome = "stj-mcp-setup-$Versao.exe"
 $exe = Join-Path $Origem $nome

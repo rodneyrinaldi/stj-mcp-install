@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Esta página é pública.** Não inclua dados de clientes, processos sigilosos, senhas nem trechos de conversas confidenciais. Falha de segurança: use a [política de segurança](https://github.com/rodneyrinaldi/stj-agent-mcp-install/security/policy).
+        **Esta página é pública.** Não inclua dados de clientes, processos sigilosos, senhas nem trechos de conversas confidenciais. Falha de segurança: use a [política de segurança](https://github.com/rodneyrinaldi/stj-mcp-install/security/policy).
   - type: input
     id: versao
     attributes:

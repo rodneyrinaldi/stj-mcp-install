@@ -6,7 +6,7 @@ O stj-mcp conecta o Claude Desktop e o Claude Code a uma base local de julgados
 do STJ, instalada no seu computador. Você pergunta em português comum, e o Claude
 busca os julgados e responde com a citação de cada um.
 
-**[Baixar para Windows](https://rodneyrinaldi.github.io/stj-agent-mcp-install/)** ·
+**[Baixar para Windows](https://rodneyrinaldi.github.io/stj-mcp-install/)** ·
 [Instalar](#instalação) ·
 [Guia de instalação](GUIA-DE-INSTALACAO.md) ·
 [Como usar](#como-usar) ·
@@ -43,8 +43,8 @@ O instalador inclui uma base reduzida, para experimentar.
 
 ## Instalação
 
-1. Na [página de download](https://rodneyrinaldi.github.io/stj-agent-mcp-install/), baixe o instalador. Todas as versões ficam
-   na página de [versões](https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases).
+1. Na [página de download](https://rodneyrinaldi.github.io/stj-mcp-install/), baixe o instalador. Todas as versões ficam
+   na página de [versões](https://github.com/rodneyrinaldi/stj-mcp-install/releases).
 2. [Confira o arquivo](#conferir-o-arquivo).
 3. Dê dois cliques nele e siga o assistente. Não é preciso ser administrador.
 4. Feche o Claude por completo, inclusive pelo ícone perto do relógio, e abra de novo.
@@ -81,7 +81,7 @@ O [GitHub CLI](https://cli.github.com) confirma que o arquivo é o mesmo que foi
 publicado neste repositório:
 
 ```powershell
-gh release verify-asset v<versão> .\stj-mcp-setup-<versão>.exe --repo rodneyrinaldi/stj-agent-mcp-install
+gh release verify-asset v<versão> .\stj-mcp-setup-<versão>.exe --repo rodneyrinaldi/stj-mcp-install
 ```
 
 </details>
@@ -133,7 +133,7 @@ busca.
 
 ## Ajuda
 
-- **Dúvida ou erro:** [abra um relato](https://github.com/rodneyrinaldi/stj-agent-mcp-install/issues/new/choose).
+- **Dúvida ou erro:** [abra um relato](https://github.com/rodneyrinaldi/stj-mcp-install/issues/new/choose).
   A página é pública: não inclua dados de clientes nem de processos sigilosos.
 - **Falha de segurança:** siga a [política de segurança](SECURITY.md), que usa um
   canal privado.

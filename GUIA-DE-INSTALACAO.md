@@ -21,7 +21,7 @@ O instalador já traz uma base reduzida, para você experimentar. Uma base compl
 
 ## Baixar o instalador e conferir o arquivo
 
-Baixe o instalador somente da [página de download do stj-mcp](https://rodneyrinaldi.github.io/stj-agent-mcp-install/) ou da página de [versões](https://github.com/rodneyrinaldi/stj-agent-mcp-install/releases). Qualquer outro endereço não é oficial.
+Baixe o instalador somente da [página de download do stj-mcp](https://rodneyrinaldi.github.io/stj-mcp-install/) ou da página de [versões](https://github.com/rodneyrinaldi/stj-mcp-install/releases). Qualquer outro endereço não é oficial.
 
 1. Na página, abra a versão mais recente e baixe o arquivo `stj-mcp-setup-<versão>.exe`.
 2. Se o navegador avisar que o arquivo não é baixado com frequência ou pode ser perigoso, o download fica pausado até você confirmar:
@@ -105,7 +105,7 @@ Primeiro, abra o atalho **Verificar a instalação** no menu Iniciar, ou rode `s
 | "Arquivo recusado: … a base instalada é a degustação" ou "… de outro titular" | Importe primeiro a sua base inicial e depois as atualizações |
 | Outro "Arquivo recusado" | Peça o arquivo de novo a quem fornece a base. A sua base não mudou |
 
-Persistindo o problema, [abra um relato](https://github.com/rodneyrinaldi/stj-agent-mcp-install/issues/new/choose). A página é pública: não inclua dados de clientes nem de processos sigilosos.
+Persistindo o problema, [abra um relato](https://github.com/rodneyrinaldi/stj-mcp-install/issues/new/choose). A página é pública: não inclua dados de clientes nem de processos sigilosos.
 
 ## Desinstalar
 
