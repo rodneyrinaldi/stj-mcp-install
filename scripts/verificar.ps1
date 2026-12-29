@@ -18,7 +18,9 @@ $permitidos = @(
     '.gitattributes', '.gitignore', 'CLAUDE.md', 'GUIA-DE-INSTALACAO.md', 'LICENSE', 'PUBLICAR.md', 'README.md', 'SECURITY.md'
     '.githooks/pre-commit', '.githooks/pre-push'
     '.github/ISSUE_TEMPLATE/problema.yml', '.github/workflows/pages.yml', '.github/workflows/verificar.yml'
-    'site/estilo.css', 'site/index.html', 'site/pagina.js'
+    'site/estilo.css', 'site/index.html', 'site/pagina.js', 'site/guia.html', 'site/guia.css', 'site/guia.js'
+    'site/telas/edge-1-aviso.png', 'site/telas/edge-2-manter.png', 'site/telas/edge-3-manter-mesmo-assim.png', 'site/telas/edge-4-abrir.png'
+    'site/telas/instalador-1-boas-vindas.png', 'site/telas/instalador-2-licenca.png', 'site/telas/instalador-3-tarefas.png', 'site/telas/instalador-4-pronto.png', 'site/telas/instalador-5-fim.png'
     'site/fontes/LICENCAS.txt', 'site/stj-mcp.png', 'site/thumbnail.jpg'
     'site/fontes/manrope-400.woff2', 'site/fontes/manrope-700.woff2', 'site/fontes/nunito-sans-400.woff2', 'site/fontes/nunito-sans-600.woff2'
     'scripts/gerar-thumbnail.ps1', 'scripts/publicar.ps1', 'scripts/thumbnail.html', 'scripts/verificar.ps1'
@@ -26,6 +28,8 @@ $permitidos = @(
 # Únicos binários aceitos, também sujeitos ao limite de tamanho.
 $binariosPermitidos = @(
     'site/stj-mcp.png', 'site/thumbnail.jpg'
+    'site/telas/edge-1-aviso.png', 'site/telas/edge-2-manter.png', 'site/telas/edge-3-manter-mesmo-assim.png', 'site/telas/edge-4-abrir.png'
+    'site/telas/instalador-1-boas-vindas.png', 'site/telas/instalador-2-licenca.png', 'site/telas/instalador-3-tarefas.png', 'site/telas/instalador-4-pronto.png', 'site/telas/instalador-5-fim.png'
     'site/fontes/manrope-400.woff2', 'site/fontes/manrope-700.woff2', 'site/fontes/nunito-sans-400.woff2', 'site/fontes/nunito-sans-600.woff2'
 )
 $padraoNotas = '^notas/v\d+\.\d+\.\d+\.md$'

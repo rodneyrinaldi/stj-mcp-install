@@ -8,7 +8,7 @@ busca os julgados e responde com a citação de cada um.
 
 **[Baixar para Windows](https://rodneyrinaldi.github.io/stj-mcp-install/)** ·
 [Instalar](#instalação) ·
-[Guia de instalação](GUIA-DE-INSTALACAO.md) ·
+[Guia de instalação](https://rodneyrinaldi.github.io/stj-mcp-install/guia.html) ·
 [Como usar](#como-usar) ·
 [Problemas comuns](#problemas-comuns) ·
 [Ajuda](#ajuda)
@@ -68,7 +68,7 @@ não importam. **Se for diferente, não execute o arquivo.**
 Se o navegador avisar que o arquivo não é baixado com frequência, o download fica
 pausado: no Chrome ou no Edge, abra os downloads com **Ctrl+J** e escolha
 **Manter** (no Edge, pelo menu de três pontos ao lado do arquivo). O passo a passo
-está no [guia de instalação](GUIA-DE-INSTALACAO.md#baixar-o-instalador-e-conferir-o-arquivo).
+está no [guia de instalação](https://rodneyrinaldi.github.io/stj-mcp-install/guia.html#baixar).
 
 Se a versão não tiver assinatura digital, o que as notas informam, o Windows pode
 mostrar "O Windows protegeu o computador". Com o SHA-256 conferido, clique em

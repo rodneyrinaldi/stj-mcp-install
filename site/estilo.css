@@ -152,6 +152,7 @@ h1 {
 .aviso p, .aviso ul { margin: 8px 0; }
 .aviso ul { padding-left: 20px; }
 .aviso li { margin-bottom: 6px; }
+.aviso .tela { display: block; width: 100%; max-width: 300px; height: auto; margin: 10px auto 4px; border-radius: 10px; }
 .aviso code, kbd { font: 0.85em ui-monospace, Consolas, monospace; }
 kbd { border: 1px solid var(--linha); border-bottom-width: 2px; border-radius: 5px; padding: 1px 6px; color: var(--texto); }
 .aviso strong { color: var(--texto); font-weight: 600; }
