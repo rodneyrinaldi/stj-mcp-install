@@ -1,0 +1,177 @@
+/* Palco do stj-mcp, no estilo da página do produto: petróleo escuro igual nos
+   dois temas, terracota e areia. Fontes Manrope e Nunito Sans (SIL OFL 1.1,
+   ver fontes/LICENCAS.txt). */
+@font-face { font-family: "Manrope"; font-weight: 400; font-display: swap; src: url("fontes/manrope-400.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-weight: 700; font-display: swap; src: url("fontes/manrope-700.woff2") format("woff2"); }
+@font-face { font-family: "Nunito Sans"; font-weight: 400; font-display: swap; src: url("fontes/nunito-sans-400.woff2") format("woff2"); }
+@font-face { font-family: "Nunito Sans"; font-weight: 600; font-display: swap; src: url("fontes/nunito-sans-600.woff2") format("woff2"); }
+
+:root {
+  color-scheme: dark;
+  --fundo: #081c21;
+  --fundo-alto: #16393f;
+  --texto: #f2ede5;
+  --suave: rgba(242, 237, 229, 0.76);
+  --fraco: rgba(242, 237, 229, 0.55);
+  --ouro: #d4956a;
+  --ouro-claro: #e0a57c;
+  --sobre-ouro: #1b1410;
+  --linha: rgba(212, 149, 106, 0.3);
+  --brilho: rgba(212, 149, 106, 0.14);
+  --vidro: rgba(242, 237, 229, 0.06);
+  --codigo: rgba(0, 0, 0, 0.32);
+  --raio: 12px;
+}
+
+* { box-sizing: border-box; }
+
+html { min-height: 100%; background: var(--fundo); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(90% 60% at 80% 0%, var(--brilho), transparent 60%),
+    linear-gradient(170deg, var(--fundo-alto), var(--fundo) 70%);
+  color: var(--texto);
+  font: 400 1.0625rem/1.6 "Nunito Sans", system-ui, sans-serif;
+}
+
+a { color: var(--texto); text-underline-offset: 4px; text-decoration-color: var(--linha); }
+a:hover { text-decoration-color: var(--ouro); }
+:focus-visible { outline: 2px solid var(--ouro); outline-offset: 3px; border-radius: 6px; }
+
+.palco {
+  flex: 1;
+  width: min(680px, 100% - 40px);
+  margin: 0 auto;
+  padding: clamp(40px, 8vh, 88px) 0 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.marca { width: min(220px, 56vw); height: auto; margin-bottom: 36px; }
+
+.rotulo {
+  margin: 0 0 16px;
+  font: 700 0.8125rem/1 "Manrope", system-ui, sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ouro);
+}
+
+h1 {
+  margin: 0 0 36px;
+  max-width: 18ch;
+  font: 400 clamp(2rem, 5vw, 3rem)/1.1 "Manrope", system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 28px;
+  border-radius: var(--raio);
+  background: var(--ouro);
+  color: var(--sobre-ouro);
+  font: 600 1.0625rem/1 "Nunito Sans", system-ui, sans-serif;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.botao:hover { background: var(--ouro-claro); }
+.botao svg { width: 20px; height: 20px; stroke: currentColor; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+.meta { margin: 14px 0 44px; font-size: 0.875rem; color: var(--fraco); }
+
+.passos {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.passos li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 14px;
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  background: var(--vidro);
+  font-size: 0.9375rem;
+  color: var(--suave);
+}
+.passos span {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid var(--ouro);
+  color: var(--ouro);
+  font: 700 0.875rem/1 "Manrope", system-ui, sans-serif;
+}
+
+.hash {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px 12px 18px;
+  border-radius: var(--raio);
+  background: var(--codigo);
+  text-align: left;
+}
+.hash__rotulo { font: 700 0.75rem/1 "Manrope", system-ui, sans-serif; letter-spacing: 0.08em; color: var(--ouro); }
+.hash code { flex: 1; min-width: 0; word-break: break-all; font: 0.8125rem/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace; color: var(--suave); }
+.copiar {
+  flex: none;
+  font: 600 0.8125rem/1 "Nunito Sans", system-ui, sans-serif;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--linha);
+  background: transparent;
+  color: var(--texto);
+  cursor: pointer;
+}
+.copiar:hover { border-color: var(--ouro); }
+
+.aviso { width: 100%; margin-top: 14px; text-align: left; font-size: 0.9375rem; color: var(--suave); }
+.aviso summary { cursor: pointer; text-align: center; color: var(--suave); padding: 8px 0; }
+.aviso summary:hover { color: var(--texto); }
+.aviso p, .aviso ul { margin: 8px 0; }
+.aviso ul { padding-left: 20px; }
+.aviso li { margin-bottom: 6px; }
+.aviso code, kbd { font: 0.85em ui-monospace, Consolas, monospace; }
+kbd { border: 1px solid var(--linha); border-bottom-width: 2px; border-radius: 5px; padding: 1px 6px; color: var(--texto); }
+.aviso strong { color: var(--texto); font-weight: 600; }
+
+.links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; margin-top: 40px; font-size: 0.9375rem; }
+
+.rodape {
+  padding: 24px 20px 32px;
+  border-top: 1px solid var(--linha);
+  text-align: center;
+  font-size: 0.8125rem;
+  color: var(--fraco);
+}
+.rodape p { margin: 0 0 4px; }
+.rodape a { color: var(--fraco); }
+
+@media (max-width: 560px) {
+  .passos { grid-template-columns: 1fr; }
+  .passos li { flex-direction: row; text-align: left; padding: 14px 16px; }
+  .hash { flex-wrap: wrap; justify-content: space-between; }
+  .hash code { order: 3; flex-basis: 100%; }
+  .botao { width: 100%; justify-content: center; }
+}

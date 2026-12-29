@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Fonte da imagem de prévia (site/thumbnail.jpg, 1200x630). Gere com scripts/gerar-thumbnail.ps1. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Manrope"; font-weight: 400; src: url("../site/fontes/manrope-400.woff2") format("woff2"); }
+  @font-face { font-family: "Manrope"; font-weight: 700; src: url("../site/fontes/manrope-700.woff2") format("woff2"); }
+  @font-face { font-family: "Nunito Sans"; font-weight: 600; src: url("../site/fontes/nunito-sans-600.woff2") format("woff2"); }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    display: flex; align-items: center; gap: 72px; padding: 0 96px;
+    background:
+      radial-gradient(70% 80% at 85% 10%, rgba(212, 149, 106, 0.16), transparent 60%),
+      linear-gradient(160deg, #16393f, #081c21 70%);
+    color: #f2ede5;
+  }
+  img { width: 340px; flex: none; }
+  .rotulo { font: 700 22px/1 "Manrope", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #d4956a; }
+  h1 { margin-top: 22px; font: 400 58px/1.1 "Manrope", sans-serif; letter-spacing: -.01em; }
+  .botao { display: inline-block; margin-top: 40px; padding: 18px 30px; border-radius: 14px; background: #d4956a; color: #1b1410; font: 600 26px/1 "Nunito Sans", sans-serif; }
+  .nota { position: absolute; left: 96px; bottom: 36px; font: 600 18px/1 "Nunito Sans", sans-serif; color: rgba(242, 237, 229, 0.55); }
+</style>
+</head>
+<body>
+  <img src="../site/stj-mcp.png" alt="">
+  <div>
+    <p class="rotulo">Versão gratuita para Windows</p>
+    <h1>Jurisprudência do STJ dentro da sua conversa com o Claude</h1>
+    <p class="botao">Baixar grátis</p>
+  </div>
+  <p class="nota">Rodney Rinaldi · OAB/SP 417.198 · Sem vínculo com o Superior Tribunal de Justiça</p>
+</body>
+</html>
